@@ -16,4 +16,4 @@ Project
 
  * <a href= "https://github.com/codestates/bsg-client/wiki/UI-Design">UI Design</a>
 
- * <a href= "https://app.gitbook.com/@bsg/s/api-document/~/drafts/-MT07RgrwtPnkNUxlGtY/">API Document</a>
+ * <a href= "https://app.gitbook.com/@bsg/s/api-document/~/drafts/-MT07RgrwtPnkNUxlGtY/" target="_blank">API Document</a>
