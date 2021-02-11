@@ -3,7 +3,7 @@
   * <a href= "https://github.com/codestates/bsg-client/">BSG-LAND</a>
 * Team
 
-  * Member Role
+  * <a href= "">Member Role</a>
 
 * Project
   * 1
