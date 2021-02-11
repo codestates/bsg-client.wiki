@@ -59,11 +59,11 @@
 |:--:|:--:|
 |**Back-End**|``Express``, ``JWT``, ``MySQL``, ``Node.js``|
 
--
+- mysql와 sequelize DB 설계
+ 
+- express 서버 설계
 
--
-
--
+- s3, ec2, cloudFront, ELB, Route53, RDS 배포
 
 </div>
 </details>
