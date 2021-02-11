@@ -50,20 +50,29 @@
 </details>
 
 
-<details>
-<summary>유재우 [ MEMBER ]</summary>
-<div markdown="1">
-<br>
-
 |POSITION 🏳️ |STACK 🏴‍☠️ |
 |:--:|:--:|
 |**Back-End**|``Express``, ``JWT``, ``MySQL``, ``Node.js``|
 
-- mysql와 sequelize DB 설계
- 
-- express 서버 설계
+- MySQL 및 Sequelize 를 이용한 DB 설계 및 구축
 
-- s3, ec2, cloudFront, ELB, Route53, RDS 배포
+- Schema 도식화 및 설계
+ 
+- Express 서버 설계
+
+- S3, EC2, CloudFront, ELB, Route53, RDS 배포 (AWS)
+
+- 게시글 작성 / 수정 / 삭제 기능 구현
+
+- RIOT API 요청을 이용한 유저 랭크 정보 가져오는 기능 구현
+
+- 댓글 / 게시글 리스트 가져오는 기능 구현
+
+- 댓글 작성 / 삭제 기능 구현
+
+- 로그인 / 로그아웃 기능 구현
+
+- Token 기능 구현
 
 </div>
 </details>
@@ -78,15 +87,24 @@
 |:--:|:--:|
 |**Back-End**|``Express``, ``JWT``, ``MySQL``, ``Node.js``|
 
--
+- 게시글 작성 / 수정 / 삭제 기능 구현
 
--
+- RIOT API 요청을 이용한 유저 랭크 정보 가져오는 기능 구현
 
--
+- 댓글 / 게시글 리스트 가져오는 기능 구현
+
+- 댓글 작성 / 삭제 기능 구현
+
+- 로그인 / 로그아웃 기능 구현
+
+- Token 기능 구현
+
+- Nav 바 작업 및 설계
+
+- Git Book 을 이용한 API 문서 작업 및 설계
 
 </div>
 </details>
-
 
 
 
