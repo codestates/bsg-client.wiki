@@ -2,8 +2,9 @@
 
   * <a href= "https://github.com/codestates/bsg-client/">BSG-LAND</a>
 * Team
-  * 1
-  * 2
+
+  * Member Role
+
 * Project
   * 1
   * 2
