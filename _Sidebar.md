@@ -8,7 +8,7 @@ Team
 
 Project
 
- * <a href= ""> Requirements </a>
+ * <a href= "https://github.com/codestates/bsg-client/wiki/Requirements"> Requirements </a>
 
  * DB Schema
 
