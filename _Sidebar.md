@@ -1,12 +1,12 @@
-# Home
+## Home
 
  * <a href= "https://github.com/codestates/bsg-client/">BSG-LAND</a>
 
-# Team
+## Team
 
  * <a href= "">Member Role</a>
 
-# Project
+## Project
 
  * Requirements
  * Flow Chart
