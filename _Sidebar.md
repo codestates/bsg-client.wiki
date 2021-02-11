@@ -6,5 +6,8 @@
   * <a href= "">Member Role</a>
 
 * Project
-  * 1
-  * 2
+  * Requirements
+  * Flow Chart
+  * DB Schema
+  * UI Design
+  * API Document
