@@ -10,10 +10,10 @@ Project
 
  * <a href= "https://github.com/codestates/bsg-client/wiki/Requirements"> Requirements </a>
 
- * DB Schema
+ * <a href= ""> DB Schema </a>
 
  * <a href= "https://github.com/codestates/bsg-client/wiki/Flow-Chart">Flow Chart</a>
 
- * UI Design
+ * <a href= "https://github.com/codestates/bsg-client/wiki/UI-Design">UI Design</a>
 
- * API Document
+ * <a href= "">API Document</a>
