@@ -49,6 +49,11 @@
 </div>
 </details>
 
+<details>
+<summary>유재우 [ MEMBER ]</summary>
+<div markdown="1">
+<br>
+
 
 |POSITION 🏳️ |STACK 🏴‍☠️ |
 |:--:|:--:|
