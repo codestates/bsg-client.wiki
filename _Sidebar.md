@@ -12,7 +12,7 @@ Project
 
  * DB Schema
 
- * Flow Chart
+ * <a href= "https://github.com/codestates/bsg-client/wiki/Flow-Chart">Flow Chart</a>
 
  * UI Design
 
