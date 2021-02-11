@@ -10,7 +10,7 @@ Project
 
  * <a href= "https://github.com/codestates/bsg-client/wiki/Requirements"> Requirements </a>
 
- * <a href= ""> DB Schema </a>
+ * <a href= "https://github.com/codestates/bsg-client/wiki/DB-Schema"> DB Schema </a>
 
  * <a href= "https://github.com/codestates/bsg-client/wiki/Flow-Chart">Flow Chart</a>
 
