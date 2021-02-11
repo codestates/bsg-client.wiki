@@ -4,4 +4,16 @@ Home
 
 Team
 
+* <a href= "https://github.com/codestates/bsg-client/wiki/Member-Role">Member Role</a>
+
 Project
+
+ * Requirements
+
+ * DB Schema
+
+ * Flow Chart
+
+ * UI Design
+
+ * API Document
