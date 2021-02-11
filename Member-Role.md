@@ -1,5 +1,7 @@
 # Member Role
 
+지상낙원, BSG-LAND 의 건설에 도움을 주신 분들의 소개를 담은 페이지 입니다.
+
 ## 1) Role  🏆
 
   - Client: 박준석, 이상철
