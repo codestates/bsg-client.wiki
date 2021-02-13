@@ -47,7 +47,7 @@ Main Page
 Login & Register (클라이언트)
  * 로그인, 회원가입 모달창 구현
  * 각 인풋값 유효성 검사 구현
- * local stoage에 토큰 값을 저장해, 정해진 기간 내 재접속 시 자동 로그인 처리가 되도록 구현
+ * Redux-persist에 토큰 값을 저장해, 정해진 기간 내 재접속 시 자동 로그인 처리가 되도록 구현
 
 Content Page (클라이언트)
  * 작성, 수정, 댓글 컴포넌트 제작
@@ -67,7 +67,7 @@ Content Page (클라이언트)
 
  State management
  * Redux 액션, 리듀서 함수 제작
- * Redux 스토어 구축 및 Thunk 적용
+ * Redux 스토어 구축 및 Thunk, Persist 적용
  
  Router
  * React-router 적용
