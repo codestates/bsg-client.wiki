@@ -3,9 +3,9 @@
 ## LOGO
 ![](https://post-phinf.pstatic.net/MjAxOTA5MThfMTA4/MDAxNTY4Nzc0MjUxNzA0.3z6jg7F23bInSpTlkiocQ4FJkbPnciNEeS39XskwfS4g.8_J_ArUMc0UTKb44NGdA6gf97s470ohJVPdfLg5V5QEg.JPEG/image002_%2816%29.jpg?type=w1200)
 
-## About
+## About 🥇
 
-세계 최고의 게임. League Of Legend.
+세계 최고의 게임.**** League Of Legend.** **👍 
 유저의 90%는 '브론즈, 실버, 골드' 브실골들을 위한 커뮤니티는 없을까 생각해보셨나요?
 
 LoL 인벤은 상위티어 포식자들 때문에 공감대 형성이 어려운적이 있었나요?
