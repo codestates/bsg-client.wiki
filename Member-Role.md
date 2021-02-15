@@ -74,7 +74,6 @@ Content Page (클라이언트)
 
  My Page
  * 마이페이지 컴포넌트 제작
- * 로그인한 유저 정보 열람 기능 구현
  * 회원정보 변경, 탈퇴 기능 구현
 
  State management
