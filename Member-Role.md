@@ -19,13 +19,27 @@
 |:--:|:--:|
 |**Front-End**|``React``, ``React-Hooks``, ``Redux``, ``Module-CSS``|
 
+- Main Page
+전반적인 CSS 디자인 구현
+
+- Content Page (클라이언트)
+
+게시판페이지 컴포넌트 제작
+작성 컴포넌트 제작
+게시글 작성기능 구현
+전반적인 CSS 디자인 구현
+
+- Nav
+
+메뉴 CSS액션 구현
+
+-Router
+
+React-router 적용
+각 페이지, 각 게시물 별 라우터 분기 처리
+
 - 페이지 UI디자인 및 CSS디자인 작업
 
-- 메인페이지, 게시글(Write)페이지,메인보드 컴포넌트 작업 및 페이지이동 
-
-- 'Figma'를 이용한 화면 설계
-
-- Nav바 CSS액션 다지인
 
 </div>
 </details>
