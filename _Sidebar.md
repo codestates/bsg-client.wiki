@@ -6,6 +6,7 @@
 
   * <a href= "https://github.com/codestates/bsg-client/wiki/Member-Role">Member Role</a>
 
+
 - ## Service Requirements
 
   * <a href= "https://github.com/codestates/bsg-client/wiki/Requirements"> Requirements </a>
