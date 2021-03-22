@@ -1,7 +1,7 @@
 # 프로젝트
 
 ## LOGO
-![](https://post-phinf.pstatic.net/MjAxOTA5MThfMTA4/MDAxNTY4Nzc0MjUxNzA0.3z6jg7F23bInSpTlkiocQ4FJkbPnciNEeS39XskwfS4g.8_J_ArUMc0UTKb44NGdA6gf97s470ohJVPdfLg5V5QEg.JPEG/image002_%2816%29.jpg?type=w1200)
+![](https://images.velog.io/images/pp8960/post/9bffb870-7a4f-4138-929e-b68a01d8904b/cooltext376116355185636.png)
 
 ## About 🥇
 
