@@ -14,6 +14,6 @@
 
   * <a href= "https://github.com/codestates/bsg-client/wiki/Flow-Chart">Flow Chart</a>
 
-  * <a href= "https://github.com/codestates/bsg-client/wiki/UI-Design">UI Design</a>
+  * <a href= "https://github.com/codestates/bsg-client/wiki/UI-Design">UX & UI</a>
 
   * <a href= "https://app.gitbook.com/@bsg/s/api-document/~/drafts/-MT07RgrwtPnkNUxlGtY/" target="_blank">API Document</a>
