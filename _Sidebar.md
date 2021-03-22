@@ -1,19 +1,19 @@
-Home
+- ## About Project
 
- * <a href= "https://github.com/codestates/bsg-client/" target="_blank">BSG-LAND</a>
+  * <a href= "https://github.com/codestates/bsg-client/" target="_blank">BSG-LAND</a>
 
-Team
+- ## Team : HTTP S1 Faker
 
-* <a href= "https://github.com/codestates/bsg-client/wiki/Member-Role">Member Role</a>
+  * <a href= "https://github.com/codestates/bsg-client/wiki/Member-Role">Member Role</a>
 
-Project
+- ## Service Requirements
 
- * <a href= "https://github.com/codestates/bsg-client/wiki/Requirements"> Requirements </a>
+  * <a href= "https://github.com/codestates/bsg-client/wiki/Requirements"> Requirements </a>
 
- * <a href= "https://github.com/codestates/bsg-client/wiki/DB-Schema"> DB Schema </a>
+  * <a href= "https://github.com/codestates/bsg-client/wiki/DB-Schema"> DB Schema </a>
 
- * <a href= "https://github.com/codestates/bsg-client/wiki/Flow-Chart">Flow Chart</a>
+  * <a href= "https://github.com/codestates/bsg-client/wiki/Flow-Chart">Flow Chart</a>
 
- * <a href= "https://github.com/codestates/bsg-client/wiki/UI-Design">UI Design</a>
+  * <a href= "https://github.com/codestates/bsg-client/wiki/UI-Design">UI Design</a>
 
- * <a href= "https://app.gitbook.com/@bsg/s/api-document/~/drafts/-MT07RgrwtPnkNUxlGtY/" target="_blank">API Document</a>
+  * <a href= "https://app.gitbook.com/@bsg/s/api-document/~/drafts/-MT07RgrwtPnkNUxlGtY/" target="_blank">API Document</a>
