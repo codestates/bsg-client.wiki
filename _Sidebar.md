@@ -4,8 +4,9 @@
 
 - ## Team : HTTP S1 Faker
 
-  * <a href= "https://github.com/codestates/bsg-client/wiki/Member-Role">Member Role</a>
-
+  * <a href= "https://github.com/codestates/bsg-client/wiki/Member-Role">Players</a>
+  * <a href= "https://github.com/codestates/bsg-client/wiki/Team-Rule">Team Rule</a>
+">Member Role</a>
 
 - ## Service Requirements
 
